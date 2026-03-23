@@ -1,0 +1,829 @@
+2026-03-21 22:35:14.684 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:35:14.689 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-21 22:35:14.691 | INFO     | bindufy:bindufy:467 | Agent ID: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:35:14.754 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: basic_agent
+2026-03-21 22:35:14.803 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-21 22:35:14.806 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:35:14.807 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-21 22:35:14.809 | ERROR    | loader:load_skills:164 | Failed to load skill skills/basic: Skill directory not found: D:\Projects\Bindu\skills\basic
+2026-03-21 22:36:17.946 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:36:17.949 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-21 22:36:17.950 | INFO     | bindufy:bindufy:467 | Agent ID: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:36:18.016 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: basic_agent
+2026-03-21 22:36:18.020 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-21 22:36:18.022 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:36:18.024 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-21 22:36:18.025 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-21 22:36:18.026 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:36:18.027 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-21 22:36:18.028 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='basic_agent', version=2026.12.5, kind=agent
+2026-03-21 22:36:18.029 | INFO     | manifest:create_manifest:324 | Agent manifest 'basic_agent' created successfully (id=ca466249-ba7d-2f10-40b3-4d899ce76a4a)
+2026-03-21 22:36:18.030 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a' successfully bindufied!
+2026-03-21 22:36:18.032 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:36:24.685 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-21 22:36:24.700 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-21 22:36:24.701 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-21 22:36:24.798 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-21 22:36:24.799 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-21 22:36:24.800 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-21 22:36:24.801 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-21 22:36:24.802 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-21 22:36:24.804 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-21 22:36:24.805 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-21 22:36:24.806 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-21 22:36:29.267 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-21 22:36:29.269 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-21 22:36:29.277 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-21 22:38:33.089 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-21 22:38:33.091 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-21 22:38:33.092 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-21 22:38:33.093 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-21 22:38:33.094 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-21 22:38:33.095 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-21 22:38:33.097 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-21 22:38:35.721 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:38:35.723 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-21 22:38:35.724 | INFO     | bindufy:bindufy:467 | Agent ID: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:38:35.792 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: basic_agent
+2026-03-21 22:38:35.796 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-21 22:38:35.798 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:38:35.799 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-21 22:38:35.800 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-21 22:38:35.800 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:38:35.802 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-21 22:38:35.803 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='basic_agent', version=2026.12.5, kind=agent
+2026-03-21 22:38:35.804 | INFO     | manifest:create_manifest:324 | Agent manifest 'basic_agent' created successfully (id=ca466249-ba7d-2f10-40b3-4d899ce76a4a)
+2026-03-21 22:38:35.805 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a' successfully bindufied!
+2026-03-21 22:38:35.807 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:38:36.974 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-21 22:38:36.990 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-21 22:38:36.991 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-21 22:38:37.012 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-21 22:38:37.013 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-21 22:38:37.014 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-21 22:38:37.015 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-21 22:38:37.015 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-21 22:38:37.017 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-21 22:38:37.019 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-21 22:38:37.020 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-21 22:38:37.133 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-21 22:38:37.135 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-21 22:38:37.140 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-21 22:54:53.327 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-21 22:54:53.328 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-21 22:54:53.329 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-21 22:54:53.330 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-21 22:54:53.331 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-21 22:54:53.333 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-21 22:54:53.335 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-21 22:54:55.321 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:54:55.325 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-21 22:54:55.326 | INFO     | bindufy:bindufy:467 | Agent ID: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:54:55.389 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: basic_agent
+2026-03-21 22:54:55.392 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-21 22:54:55.394 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:54:55.396 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-21 22:54:55.397 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-21 22:54:55.398 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:54:55.399 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-21 22:54:55.400 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='basic_agent', version=2026.12.5, kind=agent
+2026-03-21 22:54:55.401 | INFO     | manifest:create_manifest:324 | Agent manifest 'basic_agent' created successfully (id=ca466249-ba7d-2f10-40b3-4d899ce76a4a)
+2026-03-21 22:54:55.402 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a' successfully bindufied!
+2026-03-21 22:54:55.404 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:54:56.653 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-21 22:54:56.672 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-21 22:54:56.674 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-21 22:54:56.694 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-21 22:54:56.696 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-21 22:54:56.698 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-21 22:54:56.700 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-21 22:54:56.702 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-21 22:54:56.705 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-21 22:54:56.706 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-21 22:54:56.706 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-21 22:54:56.818 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-21 22:54:56.820 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-21 22:54:56.824 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-21 22:59:28.288 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-21 22:59:28.292 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-21 22:59:28.294 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-21 22:59:28.295 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-21 22:59:28.298 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-21 22:59:28.299 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-21 22:59:28.301 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-21 22:59:31.578 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:59:31.581 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-21 22:59:31.582 | INFO     | bindufy:bindufy:467 | Agent ID: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:59:31.643 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: basic_agent
+2026-03-21 22:59:31.647 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-21 22:59:31.648 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:59:31.650 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-21 22:59:31.650 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-21 22:59:31.651 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:59:31.653 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-21 22:59:31.653 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='basic_agent', version=2026.12.5, kind=agent
+2026-03-21 22:59:31.654 | INFO     | manifest:create_manifest:324 | Agent manifest 'basic_agent' created successfully (id=ca466249-ba7d-2f10-40b3-4d899ce76a4a)
+2026-03-21 22:59:31.655 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a' successfully bindufied!
+2026-03-21 22:59:31.657 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 22:59:32.699 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-21 22:59:32.714 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-21 22:59:32.715 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-21 22:59:32.730 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-21 22:59:32.734 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-21 22:59:32.735 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-21 22:59:32.736 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-21 22:59:32.736 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-21 22:59:32.737 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-21 22:59:32.738 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-21 22:59:32.739 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-21 22:59:32.848 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-21 22:59:32.849 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-21 22:59:32.854 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-21 23:04:12.732 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-21 23:04:12.734 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-21 23:04:12.738 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-21 23:04:12.740 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-21 23:04:12.743 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-21 23:04:12.743 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-21 23:04:12.747 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-21 23:04:14.596 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 23:04:14.599 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-21 23:04:14.600 | INFO     | bindufy:bindufy:467 | Agent ID: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 23:04:14.663 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: basic_agent
+2026-03-21 23:04:14.670 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-21 23:04:14.670 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 23:04:14.673 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-21 23:04:14.674 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-21 23:04:14.674 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 23:04:14.675 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-21 23:04:14.676 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='basic_agent', version=2026.12.5, kind=agent
+2026-03-21 23:04:14.677 | INFO     | manifest:create_manifest:324 | Agent manifest 'basic_agent' created successfully (id=ca466249-ba7d-2f10-40b3-4d899ce76a4a)
+2026-03-21 23:04:14.678 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a' successfully bindufied!
+2026-03-21 23:04:14.679 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 23:04:15.793 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-21 23:04:15.812 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-21 23:04:15.813 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-21 23:04:15.832 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-21 23:04:15.833 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-21 23:04:15.834 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-21 23:04:15.834 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-21 23:04:15.835 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-21 23:04:15.836 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-21 23:04:15.838 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-21 23:04:15.839 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-21 23:04:15.945 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-21 23:04:15.947 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-21 23:04:15.951 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-21 23:43:21.069 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-21 23:43:21.075 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-21 23:43:21.077 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-21 23:43:21.083 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-21 23:43:21.083 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-21 23:43:21.089 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-21 23:43:21.097 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-21 23:43:23.943 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 23:43:23.958 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-21 23:43:23.962 | INFO     | bindufy:bindufy:467 | Agent ID: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 23:43:24.066 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: basic_agent
+2026-03-21 23:43:24.083 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-21 23:43:24.090 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 23:43:24.096 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-21 23:43:24.098 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-21 23:43:24.101 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 23:43:24.155 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-21 23:43:24.157 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='basic_agent', version=2026.12.5, kind=agent
+2026-03-21 23:43:24.159 | INFO     | manifest:create_manifest:324 | Agent manifest 'basic_agent' created successfully (id=ca466249-ba7d-2f10-40b3-4d899ce76a4a)
+2026-03-21 23:43:24.159 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:test_at_example_com:basic_agent:ca466249-ba7d-2f10-40b3-4d899ce76a4a' successfully bindufied!
+2026-03-21 23:43:24.166 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: ca466249-ba7d-2f10-40b3-4d899ce76a4a
+2026-03-21 23:43:26.669 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-21 23:43:26.708 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-21 23:43:26.712 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-21 23:43:26.742 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-21 23:43:26.759 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-21 23:43:26.760 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-21 23:43:26.763 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-21 23:43:26.763 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-21 23:43:26.769 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-21 23:43:26.771 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-21 23:43:26.771 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-21 23:43:27.076 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-21 23:43:27.078 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-21 23:43:27.078 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-21 23:58:45.342 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-21 23:58:45.342 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-21 23:58:45.350 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-21 23:58:45.354 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-21 23:58:45.360 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-21 23:58:45.360 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-21 23:58:45.371 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-22 00:28:05.428 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:28:05.431 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-22 00:28:05.432 | INFO     | bindufy:bindufy:467 | Agent ID: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:28:05.602 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: ai_agent
+2026-03-22 00:28:05.605 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-22 00:28:05.608 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:28:05.609 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-22 00:28:05.610 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-22 00:28:05.612 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:28:05.614 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-22 00:28:05.615 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='ai_agent', version=2026.12.5, kind=agent
+2026-03-22 00:28:05.616 | INFO     | manifest:create_manifest:324 | Agent manifest 'ai_agent' created successfully (id=1a920092-d019-168a-2248-cbfa0c38102e)
+2026-03-22 00:28:05.617 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e' successfully bindufied!
+2026-03-22 00:28:05.618 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:28:06.586 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-22 00:28:06.602 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-22 00:28:06.603 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-22 00:28:06.624 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-22 00:28:06.625 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-22 00:28:06.626 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-22 00:28:06.627 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-22 00:28:06.628 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-22 00:28:06.630 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-22 00:28:06.631 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-22 00:28:06.633 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-22 00:28:06.747 | WARNING  | openinference:setup:439 | Missing OpenInference packages - auto-installation disabled for safety
+2026-03-22 00:28:06.749 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-22 00:28:06.750 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-22 00:28:06.753 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-22 00:29:48.965 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-22 00:29:48.967 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-22 00:29:48.969 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-22 00:29:48.970 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-22 00:29:48.972 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-22 00:29:48.974 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-22 00:29:48.977 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-22 00:29:52.280 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:29:52.284 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-22 00:29:52.285 | INFO     | bindufy:bindufy:467 | Agent ID: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:29:52.459 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: ai_agent
+2026-03-22 00:29:52.463 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-22 00:29:52.465 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:29:52.466 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-22 00:29:52.467 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-22 00:29:52.468 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:29:52.469 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-22 00:29:52.471 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='ai_agent', version=2026.12.5, kind=agent
+2026-03-22 00:29:52.472 | INFO     | manifest:create_manifest:324 | Agent manifest 'ai_agent' created successfully (id=1a920092-d019-168a-2248-cbfa0c38102e)
+2026-03-22 00:29:52.473 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e' successfully bindufied!
+2026-03-22 00:29:52.474 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:29:53.532 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-22 00:29:53.548 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-22 00:29:53.549 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-22 00:29:53.567 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-22 00:29:53.568 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-22 00:29:53.569 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-22 00:29:53.570 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-22 00:29:53.571 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-22 00:29:53.573 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-22 00:29:53.574 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-22 00:29:53.575 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-22 00:29:53.687 | WARNING  | openinference:setup:439 | Missing OpenInference packages - auto-installation disabled for safety
+2026-03-22 00:29:53.689 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-22 00:29:53.690 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-22 00:29:53.695 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-22 00:32:51.781 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-22 00:32:51.786 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-22 00:32:51.788 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-22 00:32:51.789 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-22 00:32:51.791 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-22 00:32:51.792 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-22 00:32:51.795 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-22 00:32:59.807 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:32:59.808 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-22 00:32:59.809 | INFO     | bindufy:bindufy:467 | Agent ID: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:32:59.978 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: ai_agent
+2026-03-22 00:32:59.982 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-22 00:32:59.984 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:32:59.985 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-22 00:32:59.986 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-22 00:32:59.987 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:32:59.987 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-22 00:32:59.988 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='ai_agent', version=2026.12.5, kind=agent
+2026-03-22 00:32:59.989 | INFO     | manifest:create_manifest:324 | Agent manifest 'ai_agent' created successfully (id=1a920092-d019-168a-2248-cbfa0c38102e)
+2026-03-22 00:32:59.990 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e' successfully bindufied!
+2026-03-22 00:32:59.991 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:33:00.959 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-22 00:33:00.971 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-22 00:33:00.972 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-22 00:33:00.989 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-22 00:33:00.991 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-22 00:33:00.992 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-22 00:33:00.993 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-22 00:33:00.993 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-22 00:33:00.994 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-22 00:33:00.995 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-22 00:33:00.996 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-22 00:33:01.113 | WARNING  | openinference:setup:439 | Missing OpenInference packages - auto-installation disabled for safety
+2026-03-22 00:33:01.114 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-22 00:33:01.115 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-22 00:33:01.120 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-22 00:37:29.464 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-22 00:37:29.469 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-22 00:37:29.471 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-22 00:37:29.473 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-22 00:37:29.477 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-22 00:37:29.480 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-22 00:37:29.482 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-22 00:37:32.332 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:37:32.332 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-22 00:37:32.334 | INFO     | bindufy:bindufy:467 | Agent ID: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:37:32.500 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: ai_agent
+2026-03-22 00:37:32.505 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-22 00:37:32.506 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:37:32.507 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-22 00:37:32.509 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-22 00:37:32.510 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:37:32.510 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-22 00:37:32.512 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='ai_agent', version=2026.12.5, kind=agent
+2026-03-22 00:37:32.513 | INFO     | manifest:create_manifest:324 | Agent manifest 'ai_agent' created successfully (id=1a920092-d019-168a-2248-cbfa0c38102e)
+2026-03-22 00:37:32.514 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e' successfully bindufied!
+2026-03-22 00:37:32.514 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:37:33.488 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-22 00:37:33.499 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-22 00:37:33.500 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-22 00:37:33.518 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-22 00:37:33.519 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-22 00:37:33.520 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-22 00:37:33.520 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-22 00:37:33.522 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-22 00:37:33.525 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-22 00:37:33.526 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-22 00:37:33.527 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-22 00:37:33.639 | WARNING  | openinference:setup:439 | Missing OpenInference packages - auto-installation disabled for safety
+2026-03-22 00:37:33.640 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-22 00:37:33.641 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-22 00:37:33.646 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-22 00:38:25.234 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-22 00:38:25.236 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-22 00:38:25.238 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-22 00:38:25.239 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-22 00:38:25.242 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-22 00:38:25.243 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-22 00:38:25.245 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-22 00:38:28.800 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:38:28.801 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-22 00:38:28.802 | INFO     | bindufy:bindufy:467 | Agent ID: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:38:28.983 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: ai_agent
+2026-03-22 00:38:28.985 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-22 00:38:28.985 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:38:28.990 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-22 00:38:28.990 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-22 00:38:28.992 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:38:28.993 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-22 00:38:28.994 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='ai_agent', version=2026.12.5, kind=agent
+2026-03-22 00:38:28.995 | INFO     | manifest:create_manifest:324 | Agent manifest 'ai_agent' created successfully (id=1a920092-d019-168a-2248-cbfa0c38102e)
+2026-03-22 00:38:28.996 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e' successfully bindufied!
+2026-03-22 00:38:28.997 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:38:29.966 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-22 00:38:29.981 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-22 00:38:29.982 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-22 00:38:30.000 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-22 00:38:30.001 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-22 00:38:30.002 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-22 00:38:30.003 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-22 00:38:30.003 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-22 00:38:30.005 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-22 00:38:30.006 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-22 00:38:30.007 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-22 00:38:30.116 | WARNING  | openinference:setup:439 | Missing OpenInference packages - auto-installation disabled for safety
+2026-03-22 00:38:30.117 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-22 00:38:30.118 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-22 00:38:30.123 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-22 00:39:05.010 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:39:05.013 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-22 00:39:05.017 | INFO     | bindufy:bindufy:467 | Agent ID: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:39:05.358 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: ai_agent
+2026-03-22 00:39:05.363 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-22 00:39:05.368 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:39:05.377 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-22 00:39:05.377 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-22 00:39:05.383 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:39:05.387 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-22 00:39:05.387 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='ai_agent', version=2026.12.5, kind=agent
+2026-03-22 00:39:05.397 | INFO     | manifest:create_manifest:324 | Agent manifest 'ai_agent' created successfully (id=1a920092-d019-168a-2248-cbfa0c38102e)
+2026-03-22 00:39:05.401 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e' successfully bindufied!
+2026-03-22 00:39:05.403 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:39:07.793 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-22 00:39:07.833 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-22 00:39:07.838 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-22 00:39:07.883 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-22 00:39:07.888 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-22 00:39:07.893 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-22 00:39:07.896 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-22 00:39:07.900 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-22 00:39:07.907 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-22 00:39:07.909 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-22 00:39:07.913 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-22 00:39:08.213 | WARNING  | openinference:setup:439 | Missing OpenInference packages - auto-installation disabled for safety
+2026-03-22 00:39:08.220 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-22 00:39:08.223 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-22 00:39:08.233 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-22 00:42:33.445 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-22 00:42:33.449 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-22 00:42:33.452 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-22 00:42:33.453 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-22 00:42:33.453 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-22 00:42:33.463 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-22 00:42:33.470 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-22 00:42:38.842 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:42:38.846 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-22 00:42:38.849 | INFO     | bindufy:bindufy:467 | Agent ID: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:42:39.201 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: ai_agent
+2026-03-22 00:42:39.208 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-22 00:42:39.211 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:42:39.219 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-22 00:42:39.222 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-22 00:42:39.226 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:42:39.228 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-22 00:42:39.233 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='ai_agent', version=2026.12.5, kind=agent
+2026-03-22 00:42:39.235 | INFO     | manifest:create_manifest:324 | Agent manifest 'ai_agent' created successfully (id=1a920092-d019-168a-2248-cbfa0c38102e)
+2026-03-22 00:42:39.235 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e' successfully bindufied!
+2026-03-22 00:42:39.242 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:42:41.295 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-22 00:42:41.330 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-22 00:42:41.331 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-22 00:42:41.382 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-22 00:42:41.385 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-22 00:42:41.387 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-22 00:42:41.391 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-22 00:42:41.392 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-22 00:42:41.395 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-22 00:42:41.399 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-22 00:42:41.402 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-22 00:42:41.680 | WARNING  | openinference:setup:439 | Missing OpenInference packages - auto-installation disabled for safety
+2026-03-22 00:42:41.681 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-22 00:42:41.681 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-22 00:42:41.691 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-22 00:43:11.757 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-22 00:43:11.761 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-22 00:43:11.765 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-22 00:43:11.771 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-22 00:43:11.777 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-22 00:43:11.784 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-22 00:43:11.790 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-22 00:43:17.244 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:43:17.247 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-22 00:43:17.251 | INFO     | bindufy:bindufy:467 | Agent ID: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:43:17.626 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: ai_agent
+2026-03-22 00:43:17.631 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-22 00:43:17.631 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:43:17.637 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-22 00:43:17.641 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-22 00:43:17.647 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:43:17.650 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-22 00:43:17.653 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='ai_agent', version=2026.12.5, kind=agent
+2026-03-22 00:43:17.656 | INFO     | manifest:create_manifest:324 | Agent manifest 'ai_agent' created successfully (id=1a920092-d019-168a-2248-cbfa0c38102e)
+2026-03-22 00:43:17.659 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:test_at_example_com:ai_agent:1a920092-d019-168a-2248-cbfa0c38102e' successfully bindufied!
+2026-03-22 00:43:17.661 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: 1a920092-d019-168a-2248-cbfa0c38102e
+2026-03-22 00:43:19.781 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-22 00:43:19.819 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-22 00:43:19.822 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-22 00:43:19.852 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-22 00:43:19.861 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-22 00:43:19.861 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-22 00:43:19.861 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-22 00:43:19.869 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-22 00:43:19.872 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-22 00:43:19.872 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-22 00:43:19.877 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-22 00:43:20.141 | WARNING  | openinference:setup:439 | Missing OpenInference packages - auto-installation disabled for safety
+2026-03-22 00:43:20.141 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-22 00:43:20.141 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-22 00:43:20.155 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-22 00:44:01.186 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-22 00:44:01.190 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-22 00:44:01.194 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-22 00:44:01.200 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-22 00:44:01.204 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-22 00:44:01.208 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-22 00:44:01.216 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-23 10:41:52.130 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: 591f3105-8464-e115-6dde-86ac21973dc7
+2026-03-23 10:41:52.147 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-23 10:41:52.148 | INFO     | bindufy:bindufy:467 | Agent ID: 591f3105-8464-e115-6dde-86ac21973dc7
+2026-03-23 10:41:52.723 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: financial_insight_agent
+2026-03-23 10:41:52.873 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-23 10:41:52.873 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:akash_baddie:financial_insight_agent:591f3105-8464-e115-6dde-86ac21973dc7
+2026-03-23 10:41:52.873 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-23 10:41:52.889 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-23 10:41:52.889 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:akash_baddie:financial_insight_agent:591f3105-8464-e115-6dde-86ac21973dc7
+2026-03-23 10:41:52.898 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-23 10:41:52.898 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='financial_insight_agent', version=2026.12.5, kind=agent
+2026-03-23 10:41:52.905 | INFO     | manifest:create_manifest:324 | Agent manifest 'financial_insight_agent' created successfully (id=591f3105-8464-e115-6dde-86ac21973dc7)
+2026-03-23 10:41:52.912 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:akash_baddie:financial_insight_agent:591f3105-8464-e115-6dde-86ac21973dc7' successfully bindufied!
+2026-03-23 10:41:52.913 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: 591f3105-8464-e115-6dde-86ac21973dc7
+2026-03-23 10:41:59.035 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-23 10:41:59.079 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-23 10:41:59.083 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-23 10:41:59.223 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-23 10:41:59.231 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-23 10:41:59.238 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-23 10:41:59.241 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-23 10:41:59.245 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-23 10:41:59.248 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-23 10:41:59.257 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-23 10:41:59.261 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-23 10:42:06.952 | WARNING  | openinference:setup:439 | Missing OpenInference packages - auto-installation disabled for safety
+2026-03-23 10:42:06.952 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-23 10:42:06.952 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-23 10:42:06.984 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-23 11:18:23.078 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-23 11:18:23.085 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-23 11:18:23.087 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-23 11:18:23.088 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-23 11:18:23.091 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-23 11:18:23.093 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-23 11:18:23.096 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-23 11:18:48.459 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 11:18:48.478 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-23 11:18:48.479 | INFO     | bindufy:bindufy:467 | Agent ID: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 11:18:48.799 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: financial_insight_agent
+2026-03-23 11:18:48.804 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-23 11:18:48.806 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 11:18:48.807 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-23 11:18:48.809 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-23 11:18:48.810 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 11:18:48.810 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-23 11:18:48.812 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='financial_insight_agent', version=2026.12.5, kind=agent
+2026-03-23 11:18:48.813 | INFO     | manifest:create_manifest:324 | Agent manifest 'financial_insight_agent' created successfully (id=6312202e-179c-f095-d28c-c3fb16213a9c)
+2026-03-23 11:18:48.814 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c' successfully bindufied!
+2026-03-23 11:18:48.816 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 11:18:50.017 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-23 11:18:50.020 | INFO     | bindufy:_setup_tunnel:229 | Tunnel enabled, creating public URL...
+2026-03-23 11:18:50.021 | INFO     | manager:create_tunnel:59 | Creating tunnel for localhost:3773 with subdomain 'tjshwt10bcse'
+2026-03-23 11:18:50.022 | INFO     | tunnel:start:49 | Starting FRP tunnel...
+2026-03-23 11:18:50.023 | INFO     | binary:download_binary:81 | Downloading FRP client binary for windows_AMD64...
+2026-03-23 11:18:50.939 | ERROR    | binary:download_binary:148 | Failed to download FRP client binary: FRP binary not found for platform windows_AMD64. Please check if your platform is supported or download manually from https://github.com/fatedier/frp/releases
+2026-03-23 11:18:50.942 | ERROR    | tunnel:start:55 | Failed to download FRP binary: FRP binary not found for platform windows_AMD64. Please check if your platform is supported or download manually from https://github.com/fatedier/frp/releases
+2026-03-23 11:18:50.944 | ERROR    | manager:create_tunnel:70 | Failed to create tunnel: Could not download FRP client binary: FRP binary not found for platform windows_AMD64. Please check if your platform is supported or download manually from https://github.com/fatedier/frp/releases
+2026-03-23 11:18:50.946 | ERROR    | bindufy:_setup_tunnel:253 | Failed to create tunnel: Could not download FRP client binary: FRP binary not found for platform windows_AMD64. Please check if your platform is supported or download manually from https://github.com/fatedier/frp/releases
+2026-03-23 11:18:50.949 | WARNING  | bindufy:_setup_tunnel:254 | Continuing with local-only server...
+2026-03-23 11:18:50.971 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-23 11:18:50.972 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-23 11:18:51.002 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-23 11:18:51.004 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-23 11:18:51.005 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-23 11:18:51.007 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-23 11:18:51.008 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-23 11:18:51.011 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-23 11:18:51.012 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-23 11:18:51.014 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-23 11:18:51.315 | WARNING  | openinference:setup:439 | Missing OpenInference packages - auto-installation disabled for safety
+2026-03-23 11:18:51.317 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-23 11:18:51.318 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-23 11:18:51.323 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-23 11:34:16.740 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-23 11:34:16.742 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-23 11:34:16.743 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-23 11:34:16.744 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-23 11:34:16.745 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-23 11:34:16.746 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-23 11:34:16.749 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-23 11:35:33.630 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 11:35:33.642 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-23 11:35:33.643 | INFO     | bindufy:bindufy:467 | Agent ID: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 11:35:33.858 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: financial_insight_agent
+2026-03-23 11:35:33.862 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-23 11:35:33.864 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 11:35:33.865 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-23 11:35:33.867 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-23 11:35:33.867 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 11:35:33.869 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-23 11:35:33.870 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='financial_insight_agent', version=2026.12.5, kind=agent
+2026-03-23 11:35:33.871 | INFO     | manifest:create_manifest:324 | Agent manifest 'financial_insight_agent' created successfully (id=6312202e-179c-f095-d28c-c3fb16213a9c)
+2026-03-23 11:35:33.872 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c' successfully bindufied!
+2026-03-23 11:35:33.873 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 11:35:34.803 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-23 11:35:34.805 | INFO     | bindufy:_setup_tunnel:229 | Tunnel enabled, creating public URL...
+2026-03-23 11:35:34.807 | INFO     | manager:create_tunnel:59 | Creating tunnel for localhost:3773 with subdomain 'o02yx2um8jhd'
+2026-03-23 11:35:34.808 | INFO     | tunnel:start:49 | Starting FRP tunnel...
+2026-03-23 11:35:34.809 | INFO     | binary:download_binary:81 | Downloading FRP client binary for windows_AMD64...
+2026-03-23 11:35:35.796 | ERROR    | binary:download_binary:148 | Failed to download FRP client binary: FRP binary not found for platform windows_AMD64. Please check if your platform is supported or download manually from https://github.com/fatedier/frp/releases
+2026-03-23 11:35:35.799 | ERROR    | tunnel:start:55 | Failed to download FRP binary: FRP binary not found for platform windows_AMD64. Please check if your platform is supported or download manually from https://github.com/fatedier/frp/releases
+2026-03-23 11:35:35.801 | ERROR    | manager:create_tunnel:70 | Failed to create tunnel: Could not download FRP client binary: FRP binary not found for platform windows_AMD64. Please check if your platform is supported or download manually from https://github.com/fatedier/frp/releases
+2026-03-23 11:35:35.802 | ERROR    | bindufy:_setup_tunnel:253 | Failed to create tunnel: Could not download FRP client binary: FRP binary not found for platform windows_AMD64. Please check if your platform is supported or download manually from https://github.com/fatedier/frp/releases
+2026-03-23 11:35:35.803 | WARNING  | bindufy:_setup_tunnel:254 | Continuing with local-only server...
+2026-03-23 11:35:35.814 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-23 11:35:35.816 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-23 11:35:35.834 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-23 11:35:35.835 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-23 11:35:35.837 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-23 11:35:35.837 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-23 11:35:35.838 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-23 11:35:35.840 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-23 11:35:35.841 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-23 11:35:35.842 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-23 11:35:36.023 | WARNING  | openinference:setup:439 | Missing OpenInference packages - auto-installation disabled for safety
+2026-03-23 11:35:36.024 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-23 11:35:36.025 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-23 11:35:36.030 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-23 11:35:52.136 | WARNING  | a2a_protocol:agent_run_endpoint:131 | Invalid A2A request from ::1: 4 validation errors for tagged-union[JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest]
+message/send.id
+  Input should be a valid UUID, invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `r` at 1 [type=uuid_parsing, input_value='r1', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/uuid_parsing
+message/send.params.message.messageId
+  Input should be a valid UUID, invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `m` at 1 [type=uuid_parsing, input_value='m1', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/uuid_parsing
+message/send.params.message.contextId
+  Input should be a valid UUID, invalid length: expected length 32 for simple format, found 2 [type=uuid_parsing, input_value='c1', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/uuid_parsing
+message/send.params.message.taskId
+  Input should be a valid UUID, invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `t` at 1 [type=uuid_parsing, input_value='t1', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/uuid_parsing
+2026-03-23 15:28:41.687 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:28:41.818 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-23 15:28:41.822 | INFO     | bindufy:bindufy:467 | Agent ID: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:28:42.338 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: financial_insight_agent
+2026-03-23 15:28:42.388 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-23 15:28:42.395 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:28:42.398 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-23 15:28:42.400 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-23 15:28:42.401 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:28:42.404 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-23 15:28:42.407 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='financial_insight_agent', version=2026.12.5, kind=agent
+2026-03-23 15:28:42.411 | INFO     | manifest:create_manifest:324 | Agent manifest 'financial_insight_agent' created successfully (id=6312202e-179c-f095-d28c-c3fb16213a9c)
+2026-03-23 15:28:42.414 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c' successfully bindufied!
+2026-03-23 15:28:42.416 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:28:44.941 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-23 15:28:44.945 | INFO     | bindufy:_setup_tunnel:229 | Tunnel enabled, creating public URL...
+2026-03-23 15:28:44.947 | INFO     | manager:create_tunnel:59 | Creating tunnel for localhost:3773 with subdomain 'zi9o03bhmntr'
+2026-03-23 15:28:44.949 | INFO     | tunnel:start:49 | Starting FRP tunnel...
+2026-03-23 15:28:44.950 | INFO     | binary:download_binary:81 | Downloading FRP client binary for windows_AMD64...
+2026-03-23 15:28:46.323 | ERROR    | binary:download_binary:148 | Failed to download FRP client binary: FRP binary not found for platform windows_AMD64. Please check if your platform is supported or download manually from https://github.com/fatedier/frp/releases
+2026-03-23 15:28:46.324 | ERROR    | tunnel:start:55 | Failed to download FRP binary: FRP binary not found for platform windows_AMD64. Please check if your platform is supported or download manually from https://github.com/fatedier/frp/releases
+2026-03-23 15:28:46.326 | ERROR    | manager:create_tunnel:70 | Failed to create tunnel: Could not download FRP client binary: FRP binary not found for platform windows_AMD64. Please check if your platform is supported or download manually from https://github.com/fatedier/frp/releases
+2026-03-23 15:28:46.328 | ERROR    | bindufy:_setup_tunnel:253 | Failed to create tunnel: Could not download FRP client binary: FRP binary not found for platform windows_AMD64. Please check if your platform is supported or download manually from https://github.com/fatedier/frp/releases
+2026-03-23 15:28:46.329 | WARNING  | bindufy:_setup_tunnel:254 | Continuing with local-only server...
+2026-03-23 15:28:46.345 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-23 15:28:46.346 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-23 15:28:46.390 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-23 15:28:46.393 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-23 15:28:46.394 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-23 15:28:46.395 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-23 15:28:46.397 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-23 15:28:46.402 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-23 15:28:46.404 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-23 15:28:46.405 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-23 15:28:52.752 | WARNING  | openinference:setup:439 | Missing OpenInference packages - auto-installation disabled for safety
+2026-03-23 15:28:52.754 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-23 15:28:52.754 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-23 15:28:52.761 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-23 15:29:35.937 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-23 15:29:35.940 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-23 15:29:35.942 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-23 15:29:35.943 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-23 15:29:35.945 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-23 15:29:35.947 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-23 15:29:35.949 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-23 15:29:38.866 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:29:38.867 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-23 15:29:38.869 | INFO     | bindufy:bindufy:467 | Agent ID: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:29:39.027 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: financial_insight_agent
+2026-03-23 15:29:39.031 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-23 15:29:39.034 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:29:39.035 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-23 15:29:39.035 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-23 15:29:39.036 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:29:39.038 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-23 15:29:39.039 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='financial_insight_agent', version=2026.12.5, kind=agent
+2026-03-23 15:29:39.040 | INFO     | manifest:create_manifest:324 | Agent manifest 'financial_insight_agent' created successfully (id=6312202e-179c-f095-d28c-c3fb16213a9c)
+2026-03-23 15:29:39.040 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c' successfully bindufied!
+2026-03-23 15:29:39.042 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:29:40.011 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-23 15:29:40.025 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-23 15:29:40.026 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-23 15:29:40.045 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-23 15:29:40.046 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-23 15:29:40.048 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-23 15:29:40.049 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-23 15:29:40.050 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-23 15:29:40.051 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-23 15:29:40.052 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-23 15:29:40.053 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-23 15:29:40.167 | WARNING  | openinference:setup:439 | Missing OpenInference packages - auto-installation disabled for safety
+2026-03-23 15:29:40.169 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-23 15:29:40.170 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-23 15:29:40.175 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-23 15:29:57.311 | WARNING  | a2a_protocol:agent_run_endpoint:131 | Invalid A2A request from ::1: 4 validation errors for tagged-union[JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest]
+message/send.id
+  Input should be a valid UUID, invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `r` at 1 [type=uuid_parsing, input_value='r1', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/uuid_parsing
+message/send.params.message.messageId
+  Input should be a valid UUID, invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `m` at 1 [type=uuid_parsing, input_value='m1', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/uuid_parsing
+message/send.params.message.contextId
+  Input should be a valid UUID, invalid length: expected length 32 for simple format, found 2 [type=uuid_parsing, input_value='c1', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/uuid_parsing
+message/send.params.message.taskId
+  Input should be a valid UUID, invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `t` at 1 [type=uuid_parsing, input_value='t1', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/uuid_parsing
+2026-03-23 15:33:43.747 | INFO     | task_telemetry:wrapper:130 | TaskManager.send_message completed successfully
+2026-03-23 15:33:43.760 | WARNING  | a2a_protocol:agent_run_endpoint:131 | Invalid A2A request from ::1: 1 validation error for tagged-union[JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest,JSONRPCRequest]
+tasks/get.id
+  Input should be a valid UUID, invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `r` at 1 [type=uuid_parsing, input_value='r2', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/uuid_parsing
+2026-03-23 15:37:13.338 | INFO     | task_telemetry:wrapper:130 | TaskManager.send_message completed successfully
+2026-03-23 15:37:13.347 | INFO     | task_telemetry:wrapper:130 | TaskManager.get_task completed successfully
+2026-03-23 15:37:37.836 | INFO     | task_telemetry:wrapper:130 | TaskManager.send_message completed successfully
+2026-03-23 15:37:37.846 | INFO     | task_telemetry:wrapper:130 | TaskManager.get_task completed successfully
+2026-03-23 15:38:04.200 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-23 15:38:04.201 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-23 15:38:04.202 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-23 15:38:04.202 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-23 15:38:04.204 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-23 15:38:04.205 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-23 15:38:04.207 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-23 15:38:57.892 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:38:57.899 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-23 15:38:57.900 | INFO     | bindufy:bindufy:467 | Agent ID: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:38:58.218 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: financial_insight_agent
+2026-03-23 15:38:58.223 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-23 15:38:58.227 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:38:58.229 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-23 15:38:58.230 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-23 15:38:58.231 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:38:58.233 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-23 15:38:58.235 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='financial_insight_agent', version=2026.12.5, kind=agent
+2026-03-23 15:38:58.236 | INFO     | manifest:create_manifest:324 | Agent manifest 'financial_insight_agent' created successfully (id=6312202e-179c-f095-d28c-c3fb16213a9c)
+2026-03-23 15:38:58.238 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c' successfully bindufied!
+2026-03-23 15:38:58.239 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:39:00.041 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-23 15:39:00.068 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-23 15:39:00.070 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-23 15:39:00.106 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-23 15:39:00.108 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-23 15:39:00.110 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-23 15:39:00.111 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-23 15:39:00.113 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-23 15:39:00.117 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-23 15:39:00.118 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-23 15:39:00.119 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-23 15:39:00.561 | WARNING  | openinference:setup:439 | Missing OpenInference packages - auto-installation disabled for safety
+2026-03-23 15:39:00.564 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-23 15:39:00.565 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-23 15:39:00.573 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-23 15:41:36.855 | INFO     | task_telemetry:wrapper:130 | TaskManager.send_message completed successfully
+2026-03-23 15:42:00.221 | INFO     | task_telemetry:wrapper:130 | TaskManager.get_task completed successfully
+2026-03-23 15:50:54.107 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-23 15:50:54.111 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-23 15:50:54.113 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-23 15:50:54.114 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-23 15:50:54.116 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-23 15:50:54.118 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-23 15:50:54.120 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
+2026-03-23 15:51:16.955 | INFO     | bindufy:_generate_agent_id:76 | Generated deterministic agent_id from author+name: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:51:16.959 | INFO     | bindufy:bindufy:465 | Validating handler function: handler
+2026-03-23 15:51:16.959 | INFO     | bindufy:bindufy:467 | Agent ID: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:51:17.191 | INFO     | did_setup:initialize_did_extension:95 | Initializing DID extension for agent: financial_insight_agent
+2026-03-23 15:51:17.197 | INFO     | did_setup:initialize_did_extension:130 | ✅ DID configuration and keys pass integrity check
+2026-03-23 15:51:17.202 | INFO     | did_setup:initialize_did_extension:140 | DID extension initialized successfully: did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:51:17.205 | INFO     | bindufy:bindufy:493 | Loading agent skills...
+2026-03-23 15:51:17.207 | INFO     | loader:load_skills:167 | Loaded 0 skill(s)
+2026-03-23 15:51:17.209 | INFO     | bindufy:bindufy:504 | DID Extension setup complete: did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:51:17.211 | INFO     | bindufy:bindufy:505 | Creating agent manifest...
+2026-03-23 15:51:17.213 | INFO     | manifest:create_manifest:273 | Creating agent manifest: name='financial_insight_agent', version=2026.12.5, kind=agent
+2026-03-23 15:51:17.215 | INFO     | manifest:create_manifest:324 | Agent manifest 'financial_insight_agent' created successfully (id=6312202e-179c-f095-d28c-c3fb16213a9c)
+2026-03-23 15:51:17.217 | INFO     | bindufy:bindufy:559 | Agent 'did:bindu:akash_baddie:financial_insight_agent:6312202e-179c-f095-d28c-c3fb16213a9c' successfully bindufied!
+2026-03-23 15:51:17.218 | INFO     | bindufy:bindufy:569 | Starting deployment for agent: 6312202e-179c-f095-d28c-c3fb16213a9c
+2026-03-23 15:51:18.277 | INFO     | applications:_setup_middleware:614 | Metrics middleware enabled for Prometheus monitoring
+2026-03-23 15:51:18.289 | INFO     | server_runner:run_server:52 | Starting uvicorn server at localhost:3773...
+2026-03-23 15:51:18.290 | INFO     | server_runner:run_server:53 | Press Ctrl+C to stop the server gracefully
+2026-03-23 15:51:18.310 | INFO     | applications:lifespan:304 | 🔧 Initializing storage...
+2026-03-23 15:51:18.311 | INFO     | factory:create_storage:66 | Creating storage backend: memory
+2026-03-23 15:51:18.312 | INFO     | factory:create_storage:69 | Using in-memory storage (non-persistent)
+2026-03-23 15:51:18.313 | INFO     | applications:lifespan:334 | ✅ Storage initialized: InMemoryStorage
+2026-03-23 15:51:18.314 | INFO     | applications:lifespan:337 | 🔧 Initializing scheduler...
+2026-03-23 15:51:18.317 | INFO     | factory:create_scheduler:68 | Creating scheduler backend: memory
+2026-03-23 15:51:18.318 | INFO     | factory:create_scheduler:71 | Using in-memory scheduler (single-process)
+2026-03-23 15:51:18.319 | INFO     | applications:lifespan:349 | ✅ Scheduler initialized: InMemoryScheduler
+2026-03-23 15:51:18.511 | WARNING  | openinference:setup:439 | Missing OpenInference packages - auto-installation disabled for safety
+2026-03-23 15:51:18.513 | INFO     | sentry:init_sentry:46 | Sentry is disabled
+2026-03-23 15:51:18.513 | INFO     | applications:lifespan:373 | 🔧 Starting TaskManager...
+2026-03-23 15:51:18.520 | INFO     | applications:lifespan:379 | ✅ TaskManager started
+2026-03-23 15:51:29.912 | INFO     | task_telemetry:wrapper:130 | TaskManager.send_message completed successfully
+2026-03-23 15:51:56.285 | INFO     | task_telemetry:wrapper:130 | TaskManager.get_task completed successfully
+2026-03-23 16:06:51.617 | INFO     | applications:lifespan:381 | 🛑 TaskManager stopped
+2026-03-23 16:06:51.620 | INFO     | applications:lifespan:390 | 🧹 Cleaning up storage...
+2026-03-23 16:06:51.622 | INFO     | factory:close_storage:120 | Storage connection for InMemoryStorage closed gracefully
+2026-03-23 16:06:51.623 | INFO     | applications:lifespan:394 | ✅ Storage cleanup complete
+2026-03-23 16:06:51.624 | INFO     | server_runner:handle_shutdown:27 | 
+🛑 Received SIGINT, initiating graceful shutdown...
+2026-03-23 16:06:51.626 | INFO     | server_runner:handle_shutdown:28 | Cleaning up resources (storage, scheduler, tasks)...
+2026-03-23 16:06:51.628 | INFO     | server_runner:run_server:62 | ✅ Server stopped cleanly
